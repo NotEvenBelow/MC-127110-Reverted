@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "mc127110_revert",
+  "version": "1.0.0",
+  "name": "MC-127110 Reverted",
+  "description": "Reverts the unintended water bucket interaction fix (MC-127110) to restore the old waterlogging behavior, with configurable control.",
+  "authors": ["NotEvenBelow"],
+  "contact": { "homepage": "https://modrinth.com/mod/mc-127110-reverted" },
+  "license": "Apache License 2.0",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["idk.mc127110_revert.Mc127110_revert"]
+  },
+  "mixins": ["mc-127110_revert.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": ">=1.19.3"
+  }
+}

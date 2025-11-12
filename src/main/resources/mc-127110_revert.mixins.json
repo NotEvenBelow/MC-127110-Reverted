@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "idk.mc127110_revert.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BucketItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
